@@ -13,7 +13,7 @@
 - Managed support included; priority response with Scale. Self-managed operation remains the customer’s responsibility.
 
 ## Capabilities and boundaries
-Six included solution areas: internal training, external training, online learning, microlearning, exam management, and reporting. These are not six native Moodle modules. Moodle core supports courses, quizzes, SCORM 1.2 and H5P. SCORM 2004 is not native. xAPI/LRS, PDF certificates, advanced approvals, and HRIS/SSO connections require suitable configuration, extensions, or development. Moodle and extensions retain their applicable license and copyright notices.
+Moodle core supports courses, quizzes, SCORM 1.2 and H5P. SCORM 2004 is not native. xAPI/LRS, PDF certificates, advanced approvals, and HRIS/SSO connections require suitable configuration, extensions, or development. Moodle and extensions retain their applicable license and copyright notices.
 
 ## Key pages
 - Home: https://www.hongkonglms.com/

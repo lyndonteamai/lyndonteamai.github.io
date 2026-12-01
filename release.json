@@ -1,8 +1,8 @@
 {
-  "release": "openlms-footer-content-cleanup-2026-12-01",
+  "release": "openlms-moodle-source-review-2026-12-01",
   "headline": "Hong Kong learning. Open-source freedom eLearning Platform",
-  "seo": 106,
-  "geo": 35,
+  "seo": 99,
+  "geo": 25,
   "newAstroRoutes": 31,
   "languages": [
     "en"
