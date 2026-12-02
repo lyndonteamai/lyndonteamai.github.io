@@ -16,6 +16,11 @@
   h1 { font-size: 1.9rem; margin: 0 0 10px; letter-spacing: -0.02em; }
   p { margin: 0 0 26px; color: #9fb0cc; }
   nav { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  @media (prefers-reduced-motion: no-preference) {
+    nav a { animation: recovery-in .45s ease-out both; }
+    nav a + a { animation-delay: .12s; }
+    @keyframes recovery-in { from { opacity: .65; transform: translateY(7px); } }
+  }
   a {
     display: inline-block; padding: 10px 18px; border-radius: 8px;
     border: 1px solid #2a3550; text-decoration: none; font-weight: 600;
