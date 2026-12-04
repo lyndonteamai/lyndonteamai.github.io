@@ -24,6 +24,7 @@ Moodle core supports courses, quizzes, SCORM 1.2 and H5P. SCORM 2004 is not nati
 
 ## Plan a Hong Kong eLearning project
 - Selection criteria: https://www.hongkonglms.com/hong-kong-lms/
+- Hong Kong training management system guide: https://www.hongkonglms.com/training-operations/
 - Implementation: https://www.hongkonglms.com/implementation/
 - Migration: https://www.hongkonglms.com/migration/
 - Custom courseware: https://www.hongkonglms.com/courseware/
