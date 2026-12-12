@@ -22,6 +22,8 @@ Moodle core supports courses, quizzes, SCORM 1.2 and H5P. SCORM 2004 is not nati
 - Open source: https://www.hongkonglms.com/open-source/
 - Contact: https://www.hongkonglms.com/contact/
 
+- 香港 LMS 價目表（繁體中文）: https://www.hongkonglms.com/lms-pricing-hong-kong/
+
 ## Plan a Hong Kong eLearning project
 - Learning management system selection in Hong Kong: https://www.hongkonglms.com/hong-kong-lms/
 - Hong Kong training management system guide: https://www.hongkonglms.com/training-operations/

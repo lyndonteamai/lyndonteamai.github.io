@@ -1,14 +1,15 @@
 {
-  "release": "openlms-footer-cleanup-elearning-icons-2026-12-04",
+  "release": "openlms-zh-hk-pricing-2026-12-13",
   "headline": "Hong Kong learning. Open-source freedom eLearning Platform",
   "seo": 99,
   "geo": 25,
   "newAstroRoutes": 31,
   "languages": [
-    "en"
+    "en",
+    "zh-HK"
   ],
   "legacyEnglishRoutes": "retired after content transfer",
   "canonicalOrigin": "https://www.hongkonglms.com",
-  "canonicalPages": 53,
+  "canonicalPages": 54,
   "tagline": "HONG KONG TRAINING MANAGEMENT SYSTEM EXPERT"
 }
