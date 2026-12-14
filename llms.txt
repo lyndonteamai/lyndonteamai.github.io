@@ -9,7 +9,7 @@
 - Cloud infrastructure: separately billed at cost with no markup.
 - On-premises software license: HK$0. Standard installation: HK$30,000.
 - Custom development: HK$1,500/person-day against an agreed scope.
-- Module fees and standard-format data export/exit fees: HK$0.
+- OpenLMS module license surcharge: HK$0. Standard-format export is included.
 - Managed support included; priority response with Scale. Self-managed operation remains the customer’s responsibility.
 
 ## Capabilities and boundaries
@@ -18,6 +18,9 @@ Moodle core supports courses, quizzes, SCORM 1.2 and H5P. SCORM 2004 is not nati
 ## Key pages
 - Home: https://www.hongkonglms.com/
 - Pricing: https://www.hongkonglms.com/pricing/
+- Managed, on-premises and self-managed estimates: https://www.hongkonglms.com/pricing/#estimate
+- Sample training activity and CSV report (browser simulation): https://www.hongkonglms.com/demo/
+- Implementation and migration checklist: https://www.hongkonglms.com/implementation/#planner
 - Moodle features: https://www.hongkonglms.com/moodle-features/
 - Open source: https://www.hongkonglms.com/open-source/
 - Contact: https://www.hongkonglms.com/contact/
