@@ -1,5 +1,5 @@
 {
-  "release": "openlms-certificate-retries-2026-12-16",
+  "release": "openlms-quiz-grades-2026-12-17",
   "headline": "Hong Kong learning. Open-source freedom eLearning Platform",
   "languages": [
     "en",
@@ -7,6 +7,6 @@
   ],
   "legacyEnglishRoutes": "retired after content transfer",
   "canonicalOrigin": "https://www.hongkonglms.com",
-  "canonicalPages": 56,
+  "canonicalPages": 57,
   "tagline": "HONG KONG TRAINING MANAGEMENT SYSTEM EXPERT"
 }
