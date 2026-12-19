@@ -1,5 +1,5 @@
 {
-  "release": "openlms-backup-user-data-2026-12-18",
+  "release": "openlms-course-completion-any-all-2026-12-19",
   "headline": "Hong Kong learning. Open-source freedom eLearning Platform",
   "languages": [
     "en",
@@ -7,6 +7,6 @@
   ],
   "legacyEnglishRoutes": "retired after content transfer",
   "canonicalOrigin": "https://www.hongkonglms.com",
-  "canonicalPages": 58,
+  "canonicalPages": 59,
   "tagline": "HONG KONG TRAINING MANAGEMENT SYSTEM EXPERT"
 }
